@@ -1,4 +1,4 @@
-# Trait Argonne Traiteur – site vitrine
+# Trait d’Argonne Traiteur – site vitrine
 Site statique : ouvrir `index.html` dans un navigateur.
 
 - `index.html`, `prestations.html`, `galerie.html`, `a-propos.html`, `contact.html`, `menus.html` + pages légales

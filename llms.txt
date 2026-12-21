@@ -1,4 +1,4 @@
-# Trait Argonne Traiteur
+# Trait d’Argonne Traiteur
 
 > Traiteur local en Argonne (France). Cuisine faite maison pour mariages, fêtes de famille et événements professionnels. Devis gratuit sur demande.
 
@@ -17,4 +17,5 @@
 - Zone desservie : Argonne (à préciser)
 - Téléphone : 03 00 00 00 00 (à compléter)
 - Email : contact@exemple.fr (à compléter)
+- Adresse : 24 Hameau de Bellefontaine, 55120 Futeau (Meuse)
 - Facebook : https://www.facebook.com/profile.php?id=61572675114165

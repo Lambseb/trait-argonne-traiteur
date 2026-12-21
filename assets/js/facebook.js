@@ -6,7 +6,7 @@
     var f = document.createElement("iframe");
     f.src = "https://www.facebook.com/plugins/page.php?href=" + encodeURIComponent(box.dataset.url) +
       "&tabs=timeline&width=500&height=600&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true";
-    f.title = "Page Facebook de Trait Argonne Traiteur";
+    f.title = "Page Facebook de Trait d’Argonne Traiteur";
     f.loading = "lazy";
     f.setAttribute("allow", "encrypted-media");
     box.replaceChildren(f);
