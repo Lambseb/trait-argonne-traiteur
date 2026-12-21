@@ -328,3 +328,16 @@
 @media (prefers-reduced-motion: reduce) {
   .gallery .gal img { transition: none; }
 }
+
+/* Photos des cartes et des pages prestations */
+.photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: inherit;
+}
+div.photo { overflow: hidden; border-radius: 16px; }
+.card .photo { margin-bottom: 14px; border-radius: 12px; }
+.photo--portrait { aspect-ratio: 3 / 4; max-height: 620px; }
+.photo--landscape { aspect-ratio: 4 / 3; }
