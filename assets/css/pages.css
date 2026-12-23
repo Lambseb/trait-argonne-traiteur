@@ -33,8 +33,28 @@
   margin-top: 4px;
 }
 .form__status {
-  margin-left: 12px;
+  display: block;
+  margin-top: 12px;
   color: var(--bordeaux);
+}
+.form__status--ok {
+  color: #1f6b3a;
+  font-weight: 500;
+}
+.form__status--error {
+  color: #a3202f;
+  font-weight: 500;
+}
+.form__hp {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+.form .btn[disabled] {
+  opacity: 0.6;
+  cursor: wait;
 }
 @media (max-width: 560px) {
   .form {
