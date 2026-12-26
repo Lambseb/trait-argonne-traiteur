@@ -52,6 +52,11 @@
   background: var(--rose);
   color: var(--bordeaux);
 }
+.contact-card__icon img {
+  width: 28px;
+  height: 28px;
+  display: block;
+}
 .contact-card__value {
   font: 600 1.45rem/1.3 var(--font-body);
   font-style: normal;
@@ -93,9 +98,10 @@ a.contact-card__value:hover {
   font-family: var(--font-title);
   font-size: 1.3rem;
 }
-.contact-photo__empty svg {
-  width: 44px;
-  height: 44px;
+.contact-photo__empty img {
+  width: 48px;
+  height: 48px;
+  display: block;
 }
 .contact-services {
   display: grid;
