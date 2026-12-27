@@ -155,3 +155,66 @@ a.contact-card__value:hover {
     transition: none;
   }
 }
+
+/* SEO : zones et FAQ */
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 18px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.chips li {
+  background: var(--rose);
+  color: var(--bordeaux);
+  border-radius: 999px;
+  padding: 8px 18px;
+  font-weight: 500;
+}
+.chips li a {
+  color: inherit;
+  text-decoration: none;
+}
+.chips li:hover {
+  background: var(--bordeaux);
+  color: var(--white);
+}
+.section--alt .chips li {
+  background: var(--white);
+}
+.section--alt .chips li:hover {
+  background: var(--bordeaux);
+}
+.faq {
+  max-width: 820px;
+}
+.faq details {
+  background: var(--rose);
+  border-radius: 12px;
+  padding: 16px 22px;
+  margin-bottom: 12px;
+}
+.section--alt .faq details {
+  background: var(--white);
+}
+.faq summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--bordeaux-dark);
+}
+.faq details[open] summary {
+  margin-bottom: 8px;
+}
+.faq p {
+  margin: 0;
+}
+
+.grid--2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+@media (max-width: 700px) {
+  .grid--2 {
+    grid-template-columns: 1fr;
+  }
+}

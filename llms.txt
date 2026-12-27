@@ -1,20 +1,23 @@
 # Trait d’Argonne Traiteur
 
-> Traiteur local en Argonne (France). Cuisine faite maison pour mariages, fêtes de famille et événements professionnels. Devis gratuit sur demande.
+> Traiteur en Argonne, dans la Meuse (55) et la Marne (51). Entreprise familiale installée à Futeau (55120) : cuisine traditionnelle et faite maison pour mariages, fêtes de famille, événements professionnels et associatifs. Intervention dans un rayon de 40 km autour de Futeau.
 
 ## Pages principales
-- [Accueil](https://www.trait-argonne-traiteur.fr/): présentation du traiteur
+- [Accueil](https://www.trait-argonne-traiteur.fr/): présentation du traiteur et questions fréquentes
+- [Traiteur en Meuse (55)](https://www.trait-argonne-traiteur.fr/traiteur-meuse.html): zone d'intervention en Meuse
+- [Traiteur dans la Marne (51)](https://www.trait-argonne-traiteur.fr/traiteur-marne.html): zone d'intervention dans la Marne
+- [Traiteur en Argonne](https://www.trait-argonne-traiteur.fr/traiteur-argonne.html): le territoire de l'Argonne et nos spécialités
 - [Prestations](https://www.trait-argonne-traiteur.fr/prestations.html): services proposés
-- [Mariages et réceptions](https://www.trait-argonne-traiteur.fr/prestations/mariages-receptions.html)
-- [Anniversaires et fêtes de famille](https://www.trait-argonne-traiteur.fr/prestations/fetes-de-famille.html)
-- [Événements professionnels](https://www.trait-argonne-traiteur.fr/prestations/evenements-professionnels.html)
+- [Traiteur mariage et réceptions](https://www.trait-argonne-traiteur.fr/prestations/mariages-receptions.html)
+- [Traiteur anniversaires et fêtes de famille](https://www.trait-argonne-traiteur.fr/prestations/fetes-de-famille.html)
+- [Traiteur événements professionnels et associations](https://www.trait-argonne-traiteur.fr/prestations/evenements-professionnels.html)
 - [Buffets, cocktails et repas sur mesure](https://www.trait-argonne-traiteur.fr/prestations/buffets-cocktails-sur-mesure.html)
 - [Galerie photos](https://www.trait-argonne-traiteur.fr/galerie.html)
 - [À propos](https://www.trait-argonne-traiteur.fr/a-propos.html)
-- [Contact et demande de devis](https://www.trait-argonne-traiteur.fr/contact.html)
+- [Contact](https://www.trait-argonne-traiteur.fr/contact.html)
 
 ## Informations pratiques
-- Zone desservie : 40 km autour de Futeau (55), en Argonne (Meuse et Marne)
+- Zone desservie : rayon de 40 km autour de Futeau (55), en Argonne : Meuse (55) et Marne (51)
 - Téléphone : 06 42 19 04 53
 - Email : contact@trait-d-argonne-traiteur.fr
 - Adresse : 24 Hameau de Bellefontaine, 55120 Futeau (Meuse)

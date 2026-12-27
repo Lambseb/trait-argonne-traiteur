@@ -13,3 +13,9 @@ Remplacer partout `https://www.trait-argonne-traiteur.fr` par le vrai domaine (H
 ## Contact
 Il n'y a pas de formulaire : on joint l'entreprise par téléphone, e-mail ou adresse. Les coordonnées se modifient dans `contact.html` (cartes « Comment nous joindre », pied de page, JSON-LD) et dans `index.html` (JSON-LD).
 La photo de la page contact se remplace en suivant le commentaire `PHOTO À AJOUTER` dans `contact.html`.
+
+## Référencement local
+- Mots-clés visés : traiteur Argonne, traiteur Meuse (55), traiteur Marne (51), traiteur mariage / fête de famille / événement professionnel.
+- Pages de zones : `traiteur-meuse.html`, `traiteur-marne.html`, `traiteur-argonne.html` (listes de communes à tenir à jour dans ces fichiers).
+- Les titres, descriptions, balisage JSON-LD (FAQ, zone, adresse) et `sitemap.xml` sont à mettre à jour ensemble quand le contenu change.
+- `menus.html` est en `noindex` tant qu'il n'a pas de vrai contenu : retirer cette balise et l'ajouter au sitemap une fois la page remplie.

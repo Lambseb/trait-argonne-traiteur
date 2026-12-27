@@ -16,4 +16,25 @@
     });
   }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
   els.forEach(function (el) { io.observe(el); });
+
+  // Filet de sécurité : un défilement très rapide (ou un lien d'ancre) peut faire
+  // « sauter » un élément sans que l'observateur ne le voie. On révèle alors
+  // tout élément déjà atteint ou dépassé par le défilement.
+  var pending = Array.prototype.slice.call(els);
+  var ticking = false;
+  function sweep() {
+    ticking = false;
+    pending = pending.filter(function (el) {
+      if (el.getBoundingClientRect().top < window.innerHeight - 40) {
+        show(el);
+        io.unobserve(el);
+        return false;
+      }
+      return true;
+    });
+  }
+  window.addEventListener("scroll", function () {
+    if (!ticking) { ticking = true; requestAnimationFrame(sweep); }
+  }, { passive: true });
+  window.addEventListener("load", sweep);
 })();
