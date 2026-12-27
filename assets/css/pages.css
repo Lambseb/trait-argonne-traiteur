@@ -37,7 +37,7 @@
   color: var(--text);
 }
 .contact-card__value {
-  font: 600 1.45rem/1.3 var(--font-body);
+  font: 600 1.125rem/1.3 var(--font-body);
   font-style: normal;
   color: var(--bordeaux-dark);
   text-decoration: none;

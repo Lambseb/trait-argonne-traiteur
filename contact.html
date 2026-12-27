@@ -45,75 +45,75 @@
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
     <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "ContactPage",
-      "@id": "https://www.trait-argonne-traiteur.fr/contact.html#page",
-      "url": "https://www.trait-argonne-traiteur.fr/contact.html",
-      "name": "Contact – Traiteur en Argonne à Futeau | Trait d’Argonne",
-      "description": "Contactez Trait d’Argonne Traiteur à Futeau (Meuse) : téléphone 06 42 19 04 53, e-mail et adresse. Traiteur pour mariages, fêtes de famille et événements en Argonne, dans un rayon de 40 km.",
-      "inLanguage": "fr-FR",
-      "isPartOf": {
-        "@id": "https://www.trait-argonne-traiteur.fr/#site"
-      },
-      "about": {
-        "@id": "https://www.trait-argonne-traiteur.fr/#entreprise"
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "ContactPage",
+            "@id": "https://www.trait-argonne-traiteur.fr/contact.html#page",
+            "url": "https://www.trait-argonne-traiteur.fr/contact.html",
+            "name": "Contact – Traiteur en Argonne à Futeau | Trait d’Argonne",
+            "description": "Contactez Trait d’Argonne Traiteur à Futeau (Meuse) : téléphone 06 42 19 04 53, e-mail et adresse. Traiteur pour mariages, fêtes de famille et événements en Argonne, dans un rayon de 40 km.",
+            "inLanguage": "fr-FR",
+            "isPartOf": {
+              "@id": "https://www.trait-argonne-traiteur.fr/#site"
+            },
+            "about": {
+              "@id": "https://www.trait-argonne-traiteur.fr/#entreprise"
+            }
+          },
+          {
+            "@type": "FoodEstablishment",
+            "@id": "https://www.trait-argonne-traiteur.fr/#entreprise",
+            "name": "Trait d’Argonne Traiteur",
+            "url": "https://www.trait-argonne-traiteur.fr/",
+            "image": "https://www.trait-argonne-traiteur.fr/assets/img/og-image.jpg",
+            "telephone": "+33642190453",
+            "email": "contact@trait-d-argonne-traiteur.fr",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "24 Hameau de Bellefontaine",
+              "postalCode": "55120",
+              "addressLocality": "Futeau",
+              "addressRegion": "Grand Est",
+              "addressCountry": "FR"
+            },
+            "areaServed": {
+              "@type": "GeoCircle",
+              "geoMidpoint": {
+                "@type": "GeoCoordinates",
+                "addressCountry": "FR"
+              },
+              "geoRadius": "40000"
+            },
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "customer service",
+              "telephone": "+33642190453",
+              "email": "contact@trait-d-argonne-traiteur.fr",
+              "areaServed": "FR",
+              "availableLanguage": "fr"
+            }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Accueil",
+                "item": "https://www.trait-argonne-traiteur.fr/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Contact",
+                "item": "https://www.trait-argonne-traiteur.fr/contact.html"
+              }
+            ]
+          }
+        ]
       }
-    },
-    {
-      "@type": "FoodEstablishment",
-      "@id": "https://www.trait-argonne-traiteur.fr/#entreprise",
-      "name": "Trait d’Argonne Traiteur",
-      "url": "https://www.trait-argonne-traiteur.fr/",
-      "image": "https://www.trait-argonne-traiteur.fr/assets/img/og-image.jpg",
-      "telephone": "+33642190453",
-      "email": "contact@trait-d-argonne-traiteur.fr",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "24 Hameau de Bellefontaine",
-        "postalCode": "55120",
-        "addressLocality": "Futeau",
-        "addressRegion": "Grand Est",
-        "addressCountry": "FR"
-      },
-      "areaServed": {
-        "@type": "GeoCircle",
-        "geoMidpoint": {
-          "@type": "GeoCoordinates",
-          "addressCountry": "FR"
-        },
-        "geoRadius": "40000"
-      },
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "contactType": "customer service",
-        "telephone": "+33642190453",
-        "email": "contact@trait-d-argonne-traiteur.fr",
-        "areaServed": "FR",
-        "availableLanguage": "fr"
-      }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Accueil",
-          "item": "https://www.trait-argonne-traiteur.fr/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Contact",
-          "item": "https://www.trait-argonne-traiteur.fr/contact.html"
-        }
-      ]
-    }
-  ]
-}
     </script>
     <title>Contact – Traiteur en Argonne à Futeau | Trait d’Argonne</title>
     <link
@@ -155,7 +155,10 @@
       <section class="banner">
         <div class="container">
           <h1>Contact</h1>
-          <p>Un mariage, une fête de famille, un événement à organiser ? Appelez-nous ou écrivez-nous, nous vous répondons avec plaisir.</p>
+          <p>
+            Un mariage, une fête de famille, un événement à organiser ?
+            Appelez-nous ou écrivez-nous, nous vous répondons avec plaisir.
+          </p>
         </div>
       </section>
 
@@ -163,26 +166,49 @@
         <div class="container">
           <div class="section__head">
             <h2>Comment nous joindre</h2>
-            <p>Trait d’Argonne Traiteur vous répond par téléphone et par e-mail. Nous sommes installés à Futeau, en Meuse.</p>
+            <p>
+              Trait d’Argonne Traiteur vous répond par téléphone et par e-mail.
+              Nous sommes installés à Bellefontaine (Futeau), en Meuse.
+            </p>
           </div>
           <div class="contact-cards">
             <article class="contact-card">
               <h3>Téléphone</h3>
-              <a class="contact-card__value" href="tel:+33642190453">06 42 19 04 53</a>
+              <a class="contact-card__value" href="tel:+33642190453"
+                >06 42 19 04 53</a
+              >
               <p>Le moyen le plus rapide pour échanger sur votre projet.</p>
               <a class="btn" href="tel:+33642190453">Appeler</a>
             </article>
             <article class="contact-card">
               <h3>E-mail</h3>
-              <a class="contact-card__value contact-card__value--mail" href="mailto:contact@trait-d-argonne-traiteur.fr">contact@trait-d-argonne-traiteur.fr</a>
-              <p>Écrivez-nous quand vous voulez, nous vous répondons rapidement.</p>
-              <a class="btn" href="mailto:contact@trait-d-argonne-traiteur.fr">Écrire un e-mail</a>
+              <a
+                class="contact-card__value contact-card__value--mail"
+                href="mailto:contact@trait-d-argonne-traiteur.fr"
+                >contact@trait-d-argonne-traiteur.fr</a
+              >
+              <p>
+                Écrivez-nous quand vous voulez, nous vous répondons rapidement.
+              </p>
+              <a class="btn" href="mailto:contact@trait-d-argonne-traiteur.fr"
+                >Écrire un e-mail</a
+              >
             </article>
             <article class="contact-card">
               <h3>Adresse</h3>
-              <address class="contact-card__value">24 Hameau de Bellefontaine<br />55120 Futeau</address>
-              <p>Nous intervenons dans un rayon de 40 km autour de Futeau (55).</p>
-              <a class="btn btn--ghost" href="https://www.google.com/maps/search/?api=1&amp;query=24+Hameau+de+Bellefontaine+55120+Futeau" target="_blank" rel="noopener">Voir l’itinéraire</a>
+              <address class="contact-card__value">
+                24 Hameau de Bellefontaine<br />55120 Futeau
+              </address>
+              <p>
+                Nous intervenons dans un rayon de 40 km autour de Futeau (55).
+              </p>
+              <a
+                class="btn btn--ghost"
+                href="https://www.google.com/maps/search/?api=1&amp;query=24+Hameau+de+Bellefontaine+55120+Futeau"
+                target="_blank"
+                rel="noopener"
+                >Voir l’itinéraire</a
+              >
             </article>
           </div>
         </div>
@@ -192,21 +218,35 @@
         <div class="container">
           <div class="contact-split">
             <figure class="contact-photo">
-              <!-- PHOTO À AJOUTER : remplacer le bloc <div class="contact-photo__empty">…</div> ci-dessous par :
-              <img src="assets/img/votre-photo.jpg" width="900" height="1125" alt="Description de la photo" loading="lazy" decoding="async" /> -->
-              <div class="contact-photo__empty">
-                <span>Photo à venir</span>
-              </div>
+              <img
+                src="assets/img/trait-image-contact.jpeg"
+                width="900"
+                height="1125"
+                alt="Description de la photo"
+                loading="lazy"
+                decoding="async"
+              />
             </figure>
             <div>
               <h2>Un traiteur en Argonne, près de chez vous</h2>
-              <p>Entreprise familiale basée à Futeau, Trait d’Argonne Traiteur prépare une cuisine traditionnelle et faite maison pour vos mariages, fêtes de famille, repas d’entreprise et événements, en Meuse (55) et en Marne (51), dans un rayon de 40 km autour de Futeau.</p>
-              <p>Pour que nous puissions vous répondre au mieux dès le premier échange, pensez à préparer :</p>
+              <p>
+                Entreprise familiale basée à Futeau, Trait d’Argonne Traiteur
+                prépare une cuisine traditionnelle et faite maison pour vos
+                mariages, fêtes de famille, repas d’entreprise et événements, en
+                Meuse (55) et en Marne (51), dans un rayon de 40 km autour de
+                Futeau.
+              </p>
+              <p>
+                Pour que nous puissions vous répondre au mieux dès le premier
+                échange, pensez à préparer :
+              </p>
               <ul class="checklist">
                 <li>Le type d’événement (mariage, anniversaire, repas pro…)</li>
                 <li>La date souhaitée et le lieu de réception</li>
                 <li>Le nombre approximatif de convives</li>
-                <li>Vos envies, ainsi que les allergies ou régimes à prévoir</li>
+                <li>
+                  Vos envies, ainsi que les allergies ou régimes à prévoir
+                </li>
               </ul>
             </div>
           </div>
@@ -217,15 +257,84 @@
         <div class="container">
           <div class="section__head">
             <h2>Ce que nous préparons pour vous</h2>
-            <p>Découvrez nos prestations et nos réalisations avant de nous appeler.</p>
+            <p>
+              Découvrez nos prestations et nos réalisations avant de nous
+              appeler.
+            </p>
           </div>
           <div class="contact-services">
-<a class="contact-service" href="prestations/mariages-receptions.html"><img src="assets/img/galerie/piece-montee-choux-900.webp" srcset="assets/img/galerie/piece-montee-choux-480.webp 480w, assets/img/galerie/piece-montee-choux-900.webp 900w" sizes="(max-width: 700px) 50vw, 25vw" width="900" height="1200" alt="" loading="lazy" decoding="async" /><span>Mariages et réceptions</span></a>
-<a class="contact-service" href="prestations/fetes-de-famille.html"><img src="assets/img/galerie/number-cake-anniversaire-900.webp" srcset="assets/img/galerie/number-cake-anniversaire-480.webp 480w, assets/img/galerie/number-cake-anniversaire-900.webp 900w" sizes="(max-width: 700px) 50vw, 25vw" width="900" height="675" alt="" loading="lazy" decoding="async" /><span>Fêtes de famille</span></a>
-<a class="contact-service" href="prestations/evenements-professionnels.html"><img src="assets/img/galerie/buffet-verrines-apero-900.webp" srcset="assets/img/galerie/buffet-verrines-apero-480.webp 480w, assets/img/galerie/buffet-verrines-apero-900.webp 900w" sizes="(max-width: 700px) 50vw, 25vw" width="900" height="1200" alt="" loading="lazy" decoding="async" /><span>Événements professionnels</span></a>
-<a class="contact-service" href="prestations/buffets-cocktails-sur-mesure.html"><img src="assets/img/galerie/buffet-froid-salade-900.webp" srcset="assets/img/galerie/buffet-froid-salade-480.webp 480w, assets/img/galerie/buffet-froid-salade-900.webp 900w" sizes="(max-width: 700px) 50vw, 25vw" width="900" height="507" alt="" loading="lazy" decoding="async" /><span>Buffets et repas sur mesure</span></a>
+            <a
+              class="contact-service"
+              href="prestations/mariages-receptions.html"
+              ><img
+                src="assets/img/galerie/piece-montee-choux-900.webp"
+                srcset="
+                  assets/img/galerie/piece-montee-choux-480.webp 480w,
+                  assets/img/galerie/piece-montee-choux-900.webp 900w
+                "
+                sizes="(max-width: 700px) 50vw, 25vw"
+                width="900"
+                height="1200"
+                alt=""
+                loading="lazy"
+                decoding="async"
+              /><span>Mariages et réceptions</span></a
+            >
+            <a class="contact-service" href="prestations/fetes-de-famille.html"
+              ><img
+                src="assets/img/galerie/number-cake-anniversaire-900.webp"
+                srcset="
+                  assets/img/galerie/number-cake-anniversaire-480.webp 480w,
+                  assets/img/galerie/number-cake-anniversaire-900.webp 900w
+                "
+                sizes="(max-width: 700px) 50vw, 25vw"
+                width="900"
+                height="675"
+                alt=""
+                loading="lazy"
+                decoding="async"
+              /><span>Fêtes de famille</span></a
+            >
+            <a
+              class="contact-service"
+              href="prestations/evenements-professionnels.html"
+              ><img
+                src="assets/img/galerie/buffet-verrines-apero-900.webp"
+                srcset="
+                  assets/img/galerie/buffet-verrines-apero-480.webp 480w,
+                  assets/img/galerie/buffet-verrines-apero-900.webp 900w
+                "
+                sizes="(max-width: 700px) 50vw, 25vw"
+                width="900"
+                height="1200"
+                alt=""
+                loading="lazy"
+                decoding="async"
+              /><span>Événements professionnels</span></a
+            >
+            <a
+              class="contact-service"
+              href="prestations/buffets-cocktails-sur-mesure.html"
+              ><img
+                src="assets/img/galerie/buffet-froid-salade-900.webp"
+                srcset="
+                  assets/img/galerie/buffet-froid-salade-480.webp 480w,
+                  assets/img/galerie/buffet-froid-salade-900.webp 900w
+                "
+                sizes="(max-width: 700px) 50vw, 25vw"
+                width="900"
+                height="507"
+                alt=""
+                loading="lazy"
+                decoding="async"
+              /><span>Buffets et repas sur mesure</span></a
+            >
           </div>
-          <p style="margin-top: 28px"><a class="btn btn--ghost" href="galerie.html">Voir toute la galerie</a></p>
+          <p style="margin-top: 28px">
+            <a class="btn btn--ghost" href="galerie.html"
+              >Voir toute la galerie</a
+            >
+          </p>
         </div>
       </section>
 
@@ -240,7 +349,8 @@
     <footer class="site-footer">
       <div class="container site-footer__inner">
         <div>
-          <strong>Trait d’Argonne Traiteur</strong><br />© 2026 – <a href="tel:+33642190453">06 42 19 04 53</a>
+          <strong>Trait d’Argonne Traiteur</strong><br />© 2026 –
+          <a href="tel:+33642190453">06 42 19 04 53</a>
         </div>
         <div>
           <a href="menus.html">Menus</a
@@ -252,6 +362,5 @@
     </footer>
     <script src="assets/js/nav.js" defer></script>
     <script src="assets/js/reveal.js" defer></script>
-    
   </body>
 </html>
