@@ -341,3 +341,22 @@ div.photo { overflow: hidden; border-radius: 16px; }
 .card .photo { margin-bottom: 14px; border-radius: 12px; }
 .photo--portrait { aspect-ratio: 3 / 4; max-height: 620px; }
 .photo--landscape { aspect-ratio: 4 / 3; }
+
+/* Boutons d'une carte de prestation : côte à côte, alignés en bas */
+.card--prestation {
+  padding: 22px;
+}
+.card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  width: 100%;
+  margin-top: auto;
+}
+.card__actions .btn {
+  flex: 1 1 auto;
+  padding: 11px 12px;
+  font-size: 0.92rem;
+  text-align: center;
+  white-space: nowrap;
+}
